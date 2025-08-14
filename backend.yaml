@@ -1,0 +1,7 @@
+- name: configure backend server
+  hosts: backend
+  become: yes
+  vars_files:            #for ansible_vault
+  - /var/expense/credentials_mysql.yaml
+  roles:
+  - backend

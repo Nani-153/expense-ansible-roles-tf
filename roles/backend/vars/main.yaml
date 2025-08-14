@@ -1,0 +1,4 @@
+mysql_root_password: ExpenseApp1
+# login_host: mysql.narayanarao.cloud
+app_location: /app
+component: backend
